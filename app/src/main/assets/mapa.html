@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Mapa de Usuarios</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Cargar Leaflet desde CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <style>
+        html, body, #map {
+          height: 100%;
+          margin: 0;
+          padding: 0;
+        }
+    </style>
+</head>
+<body>
+<div id="map"></div>
+
+<script>
+    var map = L.map('map').setView([0, 0], 2);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+       attribution: '...' }).addTo(map);
+
+    // Esta función acepta tanto una cadena JSON como un objeto JS
+    function cargarUsuariosDesdeAndroid(jsonInput) {
+        try {
+            var usuarios;
+            if (typeof jsonInput === 'string') {
+                usuarios = JSON.parse(jsonInput);
+            } else {
+                usuarios = jsonInput;
+            }
+
+            var bounds = [];
+            usuarios.forEach(function(usuario) {
+                if (usuario && usuario.latitud && usuario.longitud) {
+                    var marker = L.marker([usuario.latitud, usuario.longitud]).addTo(map);
+                    var popupHtml = '<b>' + (usuario.nombre || '') + '</b>' + (usuario.pais ? '<br>' + usuario.pais : '');
+                    marker.bindPopup(popupHtml);
+                    bounds.push([usuario.latitud, usuario.longitud]);
+                }
+            });
+
+            if (bounds.length > 0) {
+                map.fitBounds(bounds, { padding: [30, 30] });
+            }
+        } catch (e) {
+            console.error('Error al procesar usuarios en mapa:', e);
+        }
+    }
+</script>
+</body>
+</html>

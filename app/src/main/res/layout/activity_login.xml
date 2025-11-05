@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_rosa"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Contenedor principal con fondo blanco -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:elevation="8dp"
+            android:background="@drawable/bg_card_shape">
+
+            <!-- Logo -->
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:src="@drawable/logo_yeli_cake"
+                android:contentDescription="@string/app_name" />
+
+            <!-- Título -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="YELI'S CAKE"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/marron"
+                android:layout_marginTop="12dp" />
+
+            <!-- Subtítulo -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Ingresa a tu cuenta para continuar"
+                android:textSize="14sp"
+                android:textColor="@color/marron"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Usuario -->
+            <EditText
+                android:id="@+id/edtUsuario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Correo electrónico"
+                android:inputType="textEmailAddress"
+                android:textColor="@color/marron"
+                android:drawableStart="@android:drawable/ic_dialog_email"
+                android:drawablePadding="8dp"
+                android:padding="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input_shape" />
+
+            <!-- Contraseña -->
+            <EditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Contraseña"
+                android:inputType="textPassword"
+                android:textColor="@color/marron"
+                android:drawableStart="@android:drawable/ic_lock_lock"
+                android:drawablePadding="8dp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/bg_input_shape" />
+
+            <!-- Botón Login -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Iniciar Sesión"
+                android:textColor="@color/blanco"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_btn_gradient" />
+
+            <!-- Botón Registro -->
+            <Button
+                android:id="@+id/btnIrRegistro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Registrarse"
+                android:textColor="@color/blanco"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_btn_secondary" />
+
+            <!-- Ver usuarios -->
+            <Button
+                android:id="@+id/btnVerUsuarios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ver Usuarios Registrados"
+                android:textColor="@color/marron"
+                android:backgroundTint="@android:color/transparent"
+                android:layout_marginTop="10dp"
+                style="?attr/borderlessButtonStyle" />
+
+        </LinearLayout>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2025 YELI'S CAKE\nEndulzando tus momentos especiales"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:textColor="@color/marron"
+            android:textSize="12sp"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>

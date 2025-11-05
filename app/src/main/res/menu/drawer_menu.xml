@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_registro"
+        android:title="@string/menu_registro"
+        android:icon="@android:drawable/ic_menu_edit" />
+
+    <item
+        android:id="@+id/nav_lista_usuarios"
+        android:title="@string/menu_lista_usuarios"
+        android:icon="@android:drawable/ic_menu_agenda" />
+
+    <item
+        android:id="@+id/nav_mapa"
+        android:title="@string/menu_ver_ubicaciones"
+        android:icon="@android:drawable/ic_menu_mapmode" />
+
+</menu>

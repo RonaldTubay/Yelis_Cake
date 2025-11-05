@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/blanco">
+
+    <!-- Espacio para los items del Drawer -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical" />
+
+    <!-- Separador -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/fondo_rosa"
+        android:layout_marginVertical="8dp" />
+
+    <!-- Botón fijo de cerrar sesión -->
+    <Button
+        android:id="@+id/btnCerrarSesionDrawer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerrar sesión"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/rosa_fuerte"
+        android:textColor="@color/blanco"
+        android:elevation="4dp"
+        android:paddingVertical="10dp" />
+
+</LinearLayout>

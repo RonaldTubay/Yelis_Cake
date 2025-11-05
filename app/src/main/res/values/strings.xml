@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Yelis Cake</string>
+    <string name="open_drawer">Abrir menú</string>
+    <string name="close_drawer">Cerrar menú</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="menu_registro">Registro</string>
+    <string name="menu_lista_usuarios">Lista de usuarios</string>
+    <string name="menu_ver_ubicaciones">Ver ubicaciones</string>
+
+    <!-- Strings para activity_lista_usuarios.xml -->
+    <string name="usuarios_registrados">Usuarios Registrados</string>
+    <string name="ver_room">Ver Room</string>
+    <string name="ver_firebase">Ver Firebase</string>
+
+    <string-array name="tipos_usuario">
+        <item>Cliente</item>
+        <item>Administrador</item>
+        <item>Invitado</item>
+    </string-array>
+</resources>
